@@ -1,0 +1,89 @@
+{
+  "vm": [
+    {
+      "name": "web-server",
+      "os": "Ubuntu 24.04",
+      "cpu": "2",
+      "ram": "4",
+      "disk": "30",
+      "ssh": "restricted",
+      "id": "mxdpkgkdsntywy",
+      "web": false,
+      "status": "En ejecución"
+    }
+  ],
+  "apps": [
+    {
+      "name": "portal-empresa",
+      "runtime": "Node.js",
+      "version": "1.0.0",
+      "id": "mxdpor0jg9up4t",
+      "https": true,
+      "status": "Disponible"
+    }
+  ],
+  "users": [
+    {
+      "name": "David Mendoza",
+      "email": "david@empresatinkiwinky.com",
+      "license": "Business Basic",
+      "id": "mxdpzilm6chywg",
+      "mfa": true
+    }
+  ],
+  "answers": {
+    "0": "Cliente",
+    "1": "Proveedor",
+    "2": "Cliente",
+    "3": "Proveedor",
+    "4": "Cliente",
+    "5": "Proveedor"
+  },
+  "tickets": {
+    "0": true,
+    "1": true,
+    "2": true
+  },
+  "logs": [
+    {
+      "time": "7/12/2026, 2:25:55 p.m.",
+      "msg": "Ticket resuelto: Cuenta sin protección"
+    },
+    {
+      "time": "7/12/2026, 2:25:37 p.m.",
+      "msg": "user-mfa · David Mendoza"
+    },
+    {
+      "time": "7/12/2026, 2:25:34 p.m.",
+      "msg": "Usuario creado: David Mendoza"
+    },
+    {
+      "time": "7/12/2026, 2:17:41 p.m.",
+      "msg": "Ticket resuelto: Aplicación sin desplegar"
+    },
+    {
+      "time": "7/12/2026, 2:17:37 p.m.",
+      "msg": "app-https · portal-empresa"
+    },
+    {
+      "time": "7/12/2026, 2:17:12 p.m.",
+      "msg": "Despliegue simulado: portal-empresa"
+    },
+    {
+      "time": "7/12/2026, 2:16:02 p.m.",
+      "msg": "Ticket resuelto: Servidor expuesto a Internet"
+    },
+    {
+      "time": "7/12/2026, 2:15:55 p.m.",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "7/12/2026, 2:14:48 p.m.",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "7/12/2026, 2:13:52 p.m.",
+      "msg": "Instancia creada: web-server"
+    }
+  ]
+}
